@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<bank>
+	<card>Candy</card>
+	<cardName>Yvann</cardName>
+	<withdrawedAmount>PHP 2000</withdrawedAmount>
+	<withdrawedDate>2026-12-12</withdrawedDate>
+	<withdrawedTime>14:32</withdrawedTime>
+</bank>

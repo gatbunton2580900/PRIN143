@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<retail>
+	<batchNumber>1</batchNumber>
+	<brandName>Candy</brandName>
+	<category>sweets</category>
+	<expiry>2026-12-12</expiry>
+	<price>1.0</price>
+</retail>
